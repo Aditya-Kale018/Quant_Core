@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-05-25T23:31:51.962351",
+  "ticker": "BP",
+  "strategy": "MA Crossover",
+  "date_range": "2023-05-25 to 2026-05-25",
+  "metrics": {
+    "Initial Capital ($)": 100000.0,
+    "Final Portfolio ($)": 122139.65030701112,
+    "Total Return": 0.22139650307011122,
+    "Annualised Return": 0.06941182477100782,
+    "Volatility": 0.19481263747535252,
+    "Sharpe Ratio": 0.44320611676081484,
+    "Max Drawdown": -0.25016206328710694,
+    "Calmar Ratio": 0.2774674299489807,
+    "Total Trades": 6,
+    "Win Rate": 0.5,
+    "Avg Win ($)": 13486.470000000001,
+    "Avg Loss ($)": -6106.586666666667,
+    "Avg Win/Loss": 2.2085120110743808,
+    "Top 3 Trade P&Ls": [
+      21072.48,
+      14870.45,
+      4516.48
+    ],
+    "Bars": 751,
+    "Years": 2.98
+  }
+}

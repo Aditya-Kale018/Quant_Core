@@ -1,0 +1,14 @@
+# QUANT_CORE Terminal v2.0 — Requirements
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.26.0
+plotly>=5.18.0
+yfinance>=0.2.36
+ta>=0.11.0
+scipy>=1.12.0
+# PDF generation: use fpdf2 (NOT the legacy 'fpdf' v1 package).
+# fpdf2 installs as the 'fpdf' module but is a full rewrite of v1.
+# If you see "No module named 'fpdf'", run: pip install fpdf2
+fpdf2>=2.7.9
+matplotlib>=3.8.0
+pytest>=8.0.0

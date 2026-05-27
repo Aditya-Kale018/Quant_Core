@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-05-26T12:47:51.818008",
+  "ticker": "AAPL",
+  "strategy": "MA Crossover",
+  "date_range": "2023-05-26 to 2026-05-26",
+  "metrics": {
+    "Initial Capital ($)": 100000.0,
+    "Final Portfolio ($)": 123455.19271139256,
+    "Total Return": 0.23455192711392564,
+    "Annualised Return": 0.07336429739553996,
+    "Volatility": 0.17288989599472235,
+    "Sharpe Ratio": 0.4965029280357239,
+    "Max Drawdown": -0.19496630955217162,
+    "Calmar Ratio": 0.37629217870540954,
+    "Total Trades": 3,
+    "Win Rate": 0.6666666666666666,
+    "Avg Win ($)": 10670.375,
+    "Avg Loss ($)": -12964.57,
+    "Avg Win/Loss": 0.8230411806947705,
+    "Top 3 Trade P&Ls": [
+      12353.39,
+      8987.36,
+      -12964.57
+    ],
+    "Bars": 750,
+    "Years": 2.98
+  }
+}
